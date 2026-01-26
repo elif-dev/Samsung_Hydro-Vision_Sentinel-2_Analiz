@@ -3,7 +3,7 @@
 ![Project Status](https://img.shields.io/badge/Status-Completed-success)
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![Samsung Innovation Campus](https://img.shields.io/badge/Program-Samsung%20Innovation%20Campus-blue)
-![SDG](https://img.shields.io/badge/SDG-6%20%7C%2013%20%7C%2015-green)
+![SDG](https://img.shields.io/badge/SDG-6%20%7C%209%20%7C%2013%20%7C%2015-green)
 
 ---
 
@@ -25,7 +25,7 @@ By fusing **Remote Sensing (RS)** techniques with **Machine Learning (ML)**, we 
 ##  Methodology
 
 ### 1. Data Acquisition & Processing
-* **Source:** ESA Sentinel-2 Satellite (Copernicus Hub).
+* **Source:** ESA Sentinel-2 L2A Satellite (Copernicus Hub), Google Earth Engine (GEE)
 * **Processing:** Cloud Masking, ROI Extraction, and SWIR Fusion for precise water masking.
 * **Indices:**
     * **NDWI:** Normalized Difference Water Index (Water boundary detection).
