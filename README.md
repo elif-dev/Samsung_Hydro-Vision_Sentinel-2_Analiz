@@ -1,4 +1,4 @@
-# 💧 HYDRO-VISION: Burdur Lake Drought Analysis & Early Warning System
+#  HYDRO-VISION: Burdur Lake Drought Analysis & Early Warning System
 
 ![Project Status](https://img.shields.io/badge/Status-Completed-success)
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
@@ -7,14 +7,14 @@
 
 ---
 
-## 📖 Overview
+##  Overview
 **Hydro-Vision** is a capstone project developed within the **Samsung Innovation Campus (DS4SDGs)** program in partnership with **UNDP**. The project aims to address the critical shrinking of Burdur Lake, a Ramsar site in Turkey.
 
 By fusing **Remote Sensing (RS)** techniques with **Machine Learning (ML)**, we developed a comparative analysis framework to forecast water surface area loss up to 2028 and monitor ecological risk factors using spectral indices.
 
 ---
 
-## 🎯 Key Objectives
+##  Key Objectives
 * **Monitor:** Analyze 9 years of Sentinel-2 data (2017-2025) using **NDWI** and **NDCI** indices.
 * **Forecast:** Predict future water levels using a multi-model approach (**Linear Regression, ARIMA, ETS, GPR**).
 * **Compare:** Evaluate the performance of statistical vs. machine learning models on short time-series data.
@@ -22,7 +22,7 @@ By fusing **Remote Sensing (RS)** techniques with **Machine Learning (ML)**, we 
 
 ---
 
-## 🛰️ Methodology
+##  Methodology
 
 ### 1. Data Acquisition & Processing
 * **Source:** ESA Sentinel-2 Satellite (Copernicus Hub).
@@ -41,12 +41,12 @@ We implemented four distinct algorithms to validate our predictions:
 
 ---
 
-## 📊 Key Findings & Results
+##  Key Findings & Results
 
-### 📉 The Decline Trend
+###  The Decline Trend
 Our analysis confirmed a systematic loss of water surface area. The lake has shrunk from **~145 km² (2017)** to **~110 km² (2025)**.
 
-### 🔮 Model Comparisons (2028 Projections)
+###  Model Comparisons (2028 Projections)
 According to our comparative analysis, the models predict the following surface areas for 2028:
 
 | Model | 2028 Prediction (km²) | Insight |
@@ -56,12 +56,12 @@ According to our comparative analysis, the models predict the following surface 
 | **ARIMA** | **112.489** | Slightly more conservative decline. |
 | **GPR** | **115.144** | Suggests potential stabilization but with wider uncertainty intervals. |
 
-### 🚨 Conclusion
+###  Conclusion
 All models agree on a continued recession. Without intervention, Burdur Lake is projected to lose significantly more volume by 2030, threatening the local ecosystem and biodiversity.
 
 ---
 
-## 👥 Team
+##  Team
 
 * **Miray Hozer**
 * **Beyza Bayrak**
